@@ -1,0 +1,10 @@
+# Exact versions of the environment that ran the notebooks (Python 3.11.9, Windows; .venv of this repository).
+# Install with: pip install -r requirements.txt
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+SQLAlchemy==2.1.9
+psycopg2-binary==2.9.13
+python-dotenv==1.2.4
+ipykernel==7.4.0
